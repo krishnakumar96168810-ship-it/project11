@@ -1,6 +1,6 @@
 const words = [
 "Web Developer",
-"EV $ Energy Engineer",
+"EV&Energy Engineer",
 "Elecric vehicle Designer"
 ];
 
