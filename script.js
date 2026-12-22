@@ -1,7 +1,7 @@
 const words = [
 "Web Developer",
-"Frontend Engineer",
-"UI/UX Designer"
+"EV $ Energy Engineer",
+"Elecric vehicle Designer"
 ];
 
 let i = 0;
